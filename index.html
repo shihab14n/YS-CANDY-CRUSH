@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#211044"><title>YS Candy Crush</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar"><div class="brand"><span class="brand-mark">✦</span><div><b>YS CANDY CRUSH</b><small>SWEET MATCH ADVENTURE</small></div></div><button id="soundBtn" class="icon-btn" aria-label="Toggle sound">♫</button></header>
+  <main>
+    <section id="homeScreen" class="screen active">
+      <div class="hero"><div class="orbit o1"></div><div class="orbit o2"></div><div class="hero-candy">🍬</div><p class="eyebrow">A LITTLE SWEETNESS, A LOT OF FUN</p><h1>Sweet Match<br><em>Adventure!</em></h1><p class="sub">Swap • Match • Shine</p><div class="home-stats"><div><b id="homeLevel">1</b><small>LEVEL</small></div><div><b id="homeStars">0</b><small>STARS</small></div><div><b id="homeLives">♥ 5</b><small>LIVES</small></div></div><button id="playBtn" class="primary-btn">PLAY NOW <span>➜</span></button><button id="levelsBtn" class="text-btn">CHOOSE LEVEL</button></div>
+      <div class="feature-row"><span>✨ Special candies</span><span>🏆 100 levels</span><span>📴 Offline play</span></div>
+    </section>
+    <section id="levelsScreen" class="screen"><div class="section-head"><button class="back-btn" data-back>‹</button><div><p class="eyebrow">YOUR JOURNEY</p><h2>Level Trail</h2></div><span class="pill" id="levelProgress">1 / 100</span></div><div id="levelGrid" class="level-grid"></div></section>
+    <section id="gameScreen" class="screen"><div class="game-head"><button class="back-btn" id="gameBack">‹</button><div class="level-title"><small>LEVEL</small><b id="levelNumber">1</b></div><div class="goal"><small>TARGET</small><b id="targetScore">600</b></div><button class="icon-btn pause-btn" id="pauseBtn">Ⅱ</button></div><div class="progress-wrap"><div id="scoreProgress" class="progress-fill"></div></div><div class="score-line"><span>⭐ <b id="scoreValue">0</b></span><span>MOVES <b id="movesValue">25</b></span></div><div class="board-frame"><div id="board" class="board" role="grid" aria-label="Candy game board"></div></div><div class="hint" id="hint">Match 3 or more candies!</div><div class="booster-row"><button class="booster" id="shuffleBtn"><span>🔀</span><small>SHUFFLE</small><b id="shuffleCount">3</b></button><button class="booster" id="hammerBtn"><span>🔨</span><small>HAMMER</small><b id="hammerCount">3</b></button><button class="booster" id="extraBtn"><span>➕</span><small>+5 MOVES</small><b id="extraCount">2</b></button></div></section>
+  </main>
+  <div id="modal" class="modal"><div class="modal-card"><div id="modalIcon" class="modal-icon">⏸️</div><h2 id="modalTitle">Paused</h2><p id="modalText">Take a little break.</p><div id="modalActions" class="modal-actions"></div></div></div>
+  <div id="toast" class="toast"></div>
+  <footer>MADE FOR SWEET MOMENTS <span>✦</span></footer>
+</div>
+<script src="js/levels.js"></script><script src="js/game.js"></script><script src="js/app.js"></script>
+</body></html>
